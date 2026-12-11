@@ -1,6 +1,6 @@
 # UnityMbed Hardware Design Assets
 
-Official open-source hardware design assets, circuit schematics, and multi-layer PCB production files for the **UnityMbed Starter** and **UnityMbed Pro** development boards.
+Circuit schematics (PDF) for the **UnityMbed Starter**, **UnityMbed Pro** and **UnityMbed Learning Kit** development boards, published under CC BY 4.0.
 
 ## 📂 Repository Structure
 
